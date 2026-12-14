@@ -9,12 +9,7 @@ An exploratory data analysis and machine learning project that studies how teena
 ```text
 .
 ├── README.md
-├── requirements.txt
 ├── Social_Media_and_Teen_Mental_Health_Predictive_Analysis.ipynb
-├── data/
-│   └── .gitkeep
-└── src/
-    └── train_model.py
 ```
 
 ## Dataset
